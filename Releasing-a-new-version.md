@@ -1,4 +1,3 @@
-## Releasing a new version
 
 To trigger the pipeline for a new release, you have to tag a commit and to push
 it on the main branch.
