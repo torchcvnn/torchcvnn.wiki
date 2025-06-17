@@ -13,9 +13,6 @@ This will install torchcvnn in developer mode.
 
 **Using uv**
 
-
-**Using pip**
-
 ```
 git clone git@github.com:torchcvnn/torchcvnn.git
 uv --python 3.11 venv torchcvnn-venv
